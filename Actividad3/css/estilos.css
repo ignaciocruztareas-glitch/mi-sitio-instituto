@@ -1,0 +1,147 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root{
+  --navy: #0c2d48;
+  --accent: #2596be;
+  --muted: #f3f6f8;
+  --card: #ffffff;
+  --text: #102a43;
+}
+
+
+* { box-sizing: border-box; }
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Layout principal (NECESARIO para sticky footer) ===== */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  color: var(--text);
+  background: var(--muted);
+
+  /* --> Empujar el footer abajo */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* elemento que crece para empujar el footer */
+main.container {
+  flex: 1;
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+/* ===== Encabezado Barra de Navegacion ===== */
+.site-header {
+  background: var(--navy);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 2px 6px rgba(8,20,36,0.12);
+}
+
+.header-inner {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding: 12px 0;
+}
+
+
+.site-header .container {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:white;
+  text-decoration:none;
+}
+.logo { width:42px; height:42px; border-radius:6px; background:white; padding:6px; }
+.brand-title { font-weight:600; font-size:16px; }
+
+
+.site-nav a { color:white; text-decoration:none; margin-left:18px; font-weight:500; }
+.site-nav .btn { padding:8px 12px; border-radius:6px; }
+
+/* ===== Tarjeta de contenido ===== */
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 6px 18px rgba(16, 42, 67, 0.07);
+  margin-bottom: 24px;
+}
+
+.muted { color: #6b7a83; font-size:14px; }
+
+
+.site-footer,
+footer.site-footer {
+  background: var(--navy);
+  color: white;
+  padding: 18px 0;
+  text-align: center;
+  width: 100%;
+  margin-top: auto;
+}
+
+
+@media (max-width:768px){
+  .header-inner { flex-direction:column; gap:10px; align-items:flex-start; }
+  .site-nav { display:flex; gap:10px; flex-wrap:wrap; }
+  .brand-title { font-size:14px; }
+}
+
+.center-viewport {
+  display: flex;
+  justify-content: center;  /* centra horizontalmente */
+  align-items: center;      /* centra verticalmente */
+  height: 100vh;            /* altura completa de la ventana */
+  background: var(--muted); /* mantiene el fondo suave */
+  padding: 20px;            /* para que no quede pegado a los bordes */
+}
+
+.login-card {
+  width: 350px;            /* ancho fijo para mejor control */
+  max-width: 100%;
+  background: var(--card);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(16, 42, 67, 0.07);
+}
+
+
+table {
+  border-collapse: separate;      
+  border-spacing: 20px 12px;      
+  width: 100%;
+  margin-top: 20px;                
+  font-size: 0.95rem;
+}
+
+th, td {
+  padding: 10px 15px;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid #ddd;  
+}
+
+
+th {
+  background-color: var(--muted);
+  font-weight: 600;
+}

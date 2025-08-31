@@ -1,0 +1,31 @@
+<?php 
+session_start(); 
+include 'includes/navbar.php';
+include 'includes/footer.php';
+render_navbar('Inicio - Sistema de Exámenes');
+?>
+<main class="container py-4">
+
+  <div class="card shadow-sm mb-4">
+    <div class="card-body">
+      <h1 class="h3 mb-2">Instituto de Educación Superior - Héroes de la Nación</h1>
+      <p class="text-muted mb-0">La educación no cambia el mundo, cambia a las personas que lo harán.</p>
+    </div>
+  </div>
+
+  <div class="row g-0 bg-white rounded shadow overflow-hidden">
+    <div class="col-12 col-md-6 p-4">
+      <h3 class="h5 text-primary mb-3">¿Quiénes somos?</h3>
+      <ul class="list-unstyled mb-0">
+        <li class="text-muted mb-2"><strong>Misión:</strong> Formar estudiantes críticos, creativos y comprometidos con su comunidad.</li>
+        <li class="text-muted mb-2"><strong>Visión:</strong> Ser reconocidos como una institución educativa líder, que promueve la excelencia académica.</li>
+        <li class="text-muted"><strong>Valores:</strong> Respeto, Responsabilidad, Excelencia, Integridad y Colaboración.</li>
+      </ul>
+    </div>
+    <div class="col-12 col-md-6">
+      <img src="img/Universidad.png" alt="Imagen institucional" class="w-100 h-100" style="object-fit:cover; min-height:260px;">
+    </div>
+  </div>
+
+</main>
+<?php render_footer(); ?>
